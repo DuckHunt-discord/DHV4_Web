@@ -1,4 +1,4 @@
-FROM python:3.15.2-trixie
+FROM python:3.15.3-trixie
 
 # ============================================================================
 # APT PACKAGE VERSION PINNING
